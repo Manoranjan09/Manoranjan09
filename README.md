@@ -140,6 +140,7 @@ My work revolves around **Generative AI, LLM applications, retrieval systems, an
 
 ---
 
+
 <div align="center">
 
 ## 04 / SELECTED WORK
@@ -164,7 +165,7 @@ A fitness platform combining conversational AI, personalized workout generation,
 
 <br/>
 
-<a href="https://fitmind-ai-drab.vercel.app/">
+<a href="https://fitmind-ai-drab.vercel.app/" target="_blank">
 <img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-F97316?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
@@ -183,12 +184,13 @@ An exam-preparation platform exploring document retrieval, semantic search, embe
 
 <br/>
 
-<a href="https://github.com/Manoranjan09?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-171717?style=for-the-badge&logo=github&logoColor=F97316" />
+<a href="https://clean-frontend-ssc-prep.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-F97316?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -201,6 +203,12 @@ An exam-preparation platform exploring document retrieval, semantic search, embe
 A healthcare CRM project focused on backend APIs, conversational AI integration, and data-driven workflows.
 
 `React` `FastAPI` `PostgreSQL` `LangGraph`
+
+<br/>
+
+<a href="https://hospital-dental.vercel.app/login" target="_blank">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-F97316?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
 </td>
 <td width="50%" valign="top">
@@ -226,6 +234,7 @@ An AI-focused project exploring text similarity, content analysis, and automated
 </a>
 
 </div>
+
 
 ---
 
