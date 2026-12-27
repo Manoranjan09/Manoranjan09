@@ -240,36 +240,47 @@ An AI-focused project exploring text similarity, content analysis, and automated
 
 <div align="center">
 
+
 ## 05 / GITHUB INSIGHTS
 
 *Activity, consistency, and the languages behind my work.*
 
-<br/>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Manoranjan09&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=F97316&icon_color=F97316&text_color=E5E7EB&rank_icon=github&include_all_commits=true"
+    height="180"
+    alt="Manoranjan's GitHub stats"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=Manoranjan09&hide_border=true&background=0B0F19&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF"
+    height="180"
+    alt="GitHub contribution streak"
+  />
+</p>
 
-<a href="https://github.com/Manoranjan09">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Manoranjan09&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=F97316&icon_color=F97316&text_color=E5E7EB&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-</a>
-<a href="https://github.com/Manoranjan09">
-<img width="48%" src="https://streak-stats.demolab.com?user=Manoranjan09&hide_border=true&background=0B0F19&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub streak" />
-</a>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manoranjan09&layout=compact&hide_border=true&bg_color=0B0F19&title_color=F97316&text_color=E5E7EB&langs_count=8"
+    height="180"
+    alt="Most used programming languages"
+  />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Manoranjan09&bg_color=0B0F19&color=F97316&line=F97316&point=FFFFFF&area=true&area_color=F97316&hide_border=true&custom_title=GitHub%20Contribution%20Activity&radius=8"
+    width="95%"
+    alt="GitHub contribution activity graph"
+  />
+</p>
 
-<a href="https://github.com/Manoranjan09">
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manoranjan09&layout=compact&hide_border=true&bg_color=0B0F19&title_color=F97316&text_color=E5E7EB&langs_count=8" alt="Most used languages" />
-</a>
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/VIEW%20ALL%20CONTRIBUTIONS-GITHUB-F97316?style=for-the-badge&logo=github&logoColor=white"
+    alt="View all GitHub contributions"
+  />
+</p>
 
-<br/><br/>
-
-<a href="https://github.com/Manoranjan09">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Manoranjan09&bg_color=0B0F19&color=F97316&line=F97316&point=FFFFFF&area=true&area_color=F97316&hide_border=true&custom_title=GitHub%20Contribution%20Activity&radius=8" alt="GitHub contribution activity graph" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Manoranjan09">
-<img src="https://img.shields.io/badge/VIEW%20ALL%20CONTRIBUTIONS-GITHUB-F97316?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 
 </div>
 
