@@ -25,6 +25,26 @@
 
 </div>
 
+<div align="center">
+
+## 06 / LEETCODE JOURNEY
+
+*Consistency over intensity. One problem at a time.*
+
+<br/>
+
+<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+<img src="https://img.shields.io/badge/LEETCODE-VIEW%20PROFILE-F97316?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img width="55%" src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Statistics" />
+
+<br/>
+
+</div>
+
 <br/>
 
 <!-- INTRODUCTION -->
