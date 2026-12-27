@@ -25,26 +25,6 @@
 
 </div>
 
-<div align="center">
-
-## 06 / LEETCODE JOURNEY
-
-*Consistency over intensity. One problem at a time.*
-
-<br/>
-
-<a href="https://leetcode.com/u/manoranjan507/">
-<img src="https://img.shields.io/badge/LEETCODE-VIEW%20PROFILE-F97316?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img width="55%" src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Statistics" />
-
-<br/>
-
-</div>
-
 <br/>
 
 <!-- INTRODUCTION -->
@@ -258,21 +238,53 @@ An AI-focused project exploring text similarity, content analysis, and automated
 <br/>
 
 <a href="https://github.com/Manoranjan09">
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Manoranjan09&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=F97316&icon_color=F97316&text_color=E5E7EB&rank_icon=github" alt="GitHub stats" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Manoranjan09&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=F97316&icon_color=F97316&text_color=E5E7EB&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
 </a>
 <a href="https://github.com/Manoranjan09">
-<img height="175" src="https://streak-stats.demolab.com?user=Manoranjan09&hide_border=true&background=0B0F19&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub streak" />
+<img width="48%" src="https://streak-stats.demolab.com?user=Manoranjan09&hide_border=true&background=0B0F19&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub streak" />
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/Manoranjan09">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manoranjan09&layout=compact&hide_border=true&bg_color=0B0F19&title_color=F97316&text_color=E5E7EB&langs_count=8" alt="Most used languages" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manoranjan09&layout=compact&hide_border=true&bg_color=0B0F19&title_color=F97316&text_color=E5E7EB&langs_count=8" alt="Most used languages" />
 </a>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Manoranjan09&bg_color=0B0F19&color=F97316&line=F97316&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+<a href="https://github.com/Manoranjan09">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Manoranjan09&bg_color=0B0F19&color=F97316&line=F97316&point=FFFFFF&area=true&area_color=F97316&hide_border=true&custom_title=GitHub%20Contribution%20Activity&radius=8" alt="GitHub contribution activity graph" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Manoranjan09">
+<img src="https://img.shields.io/badge/VIEW%20ALL%20CONTRIBUTIONS-GITHUB-F97316?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## 06 / LEETCODE JOURNEY
+
+*Consistency over intensity. One problem at a time.*
+
+<br/>
+
+<a href="https://leetcode.com/u/manoranjan507/">
+<img src="https://img.shields.io/badge/LEETCODE-VIEW%20PROFILE-F97316?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/manoranjan507/">
+<img width="65%" src="https://leetcard.jacoblin.cool/manoranjan507?theme=dark&font=Baloo_2&extension=heatmap" alt="Manoranjan's LeetCode Statistics and Heatmap" />
+</a>
+
+<br/><br/>
 
 </div>
 
@@ -282,7 +294,7 @@ An AI-focused project exploring text similarity, content analysis, and automated
 <tr>
 <td width="60%" valign="top">
 
-## 06 / OUTSIDE THE TERMINAL
+## 07 / OUTSIDE THE TERMINAL
 
 ♟️ Chess
 
@@ -295,7 +307,7 @@ An AI-focused project exploring text similarity, content analysis, and automated
 </td>
 <td width="40%" valign="top">
 
-## 07 / THE NEXT BUILD
+## 08 / THE NEXT BUILD
 
 Always exploring new ideas, improving engineering fundamentals, and building projects that connect intelligent software with real-world needs.
 
