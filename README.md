@@ -33,7 +33,7 @@
 
 <br/>
 
-<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+<a href="https://leetcode.com/u/manoranjan507/">
 <img src="https://img.shields.io/badge/LEETCODE-VIEW%20PROFILE-F97316?style=for-the-badge&logo=leetcode&logoColor=white" />
 </a>
 
